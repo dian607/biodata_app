@@ -124,10 +124,10 @@ class BiodataScreen extends StatelessWidget {
                   border: Border.all(color: Colors.black45, width: 3),
                   image: const DecorationImage(
                     // Ganti URL ini dengan URL foto Anda
-                    image: NetworkImage(
-                       'assets/images/Iyan.jpg'),
-                    fit: BoxFit.cover,
-                  ),
+                      image: AssetImage(
+                          'assets/images/Iyan.jpg'), // <--- LOKASI PENTING
+                      fit: BoxFit.cover,
+                      ),
                   boxShadow: [
                     BoxShadow(
                       color: Colors.black.withAlpha(128),
